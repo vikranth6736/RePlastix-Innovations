@@ -1,2 +1,2 @@
 # Screenshots
-Add genuine screenshots from your Salesforce org: app navigation, product, order, pending restock request, approved request, updated stock, and Apex test results.
+ genuine screenshots from my Salesforce org: app navigation, product, order, pending restock request, approved request, updated stock, and Apex test results.
