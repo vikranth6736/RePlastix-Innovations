@@ -1,0 +1,6 @@
+.sfdx/\n.sf/\n.vscode/\n.idea/\n.DS_Store\nThumbs.db\n*.log\n
+.sf/
+.sfdx/
+node_modules/
+.DS_Store
+*.log
